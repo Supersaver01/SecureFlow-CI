@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "devsecops",
+    "name": "Synthetic SecureFlow CI asset",
+    "attributes": {
+      "branch_protection": false,
+      "required_reviews": 0.9,
+      "workflow_permissions": "write-all",
+      "third_party_actions_unpinned": true,
+      "secrets_in_logs": true,
+      "deployment_approval": false,
+      "artifact_retention_days": 366,
+      "code_scanning": false,
+      "dependency_scanning": false,
+      "runner_persistent": true,
+      "provenance_required": false,
+      "secret_scanning": false,
+      "owner": "platform-team"
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "branch_protection": true,
+      "required_reviews": 2,
+      "workflow_permissions": "restricted",
+      "third_party_actions_unpinned": false,
+      "secrets_in_logs": false,
+      "deployment_approval": true,
+      "artifact_retention_days": 364,
+      "code_scanning": true,
+      "dependency_scanning": true,
+      "runner_persistent": false,
+      "provenance_required": true,
+      "secret_scanning": true
+    }
+  }
+]
