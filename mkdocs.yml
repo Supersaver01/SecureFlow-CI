@@ -1,0 +1,8 @@
+site_name: SecureFlow CI
+site_description: Policy-driven CI/CD security gates and workflow assurance
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
